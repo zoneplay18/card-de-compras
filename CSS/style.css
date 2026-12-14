@@ -1,0 +1,50 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  
+  /* Configuração do background */
+  background-image: url('../HTML/Loja\ de\ roupas\ ZP.png'); /* Ajuste o caminho */
+  background-size: cover;          /* Faz a imagem cobrir tudo */
+  background-position: center;     /* Centraliza */
+  background-repeat: no-repeat;
+  background-attachment: fixed;    /* Fica parada ao rolar a página */
+  
+  /* Camada escura por cima para o texto branco aparecer */
+  background-color: rgba(0, 0, 0, 0.7); 
+  background-blend-mode: multiply;
+
+  /* Centralização do card */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card {
+    background-color: black;
+    padding: 20px; /* Reduzi drasticamente para caber no seu height */
+    border-radius: 12px;
+    width: 250px;
+    height: 350px; /* Aumentei a altura para o padding caber */
+    flex-shrink: 0;
+    
+    background-image: linear-gradient(#17161b, #17161b), linear-gradient(to bottom, #17161b, #d4af37);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border: 4px solid transparent;
+}
+.card  h1 {
+    color: white;
+    font-size: 10px;
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+.card img {
+    max-width: 100%; /* Garantir que ela respeite a largura do card */
+    display: block;
+    margin: 0 auto; /* Centraliza a imagem */
+    object-fit: contain; /* Ajusta a imagem sem distorcer */
+    width: 400px;
+}
